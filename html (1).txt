@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+    <head> 
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Мої улюблені книги</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Roboto:ital@0;1&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" type="text/css" href="stylebooks.css"
+    </head>
+    <body>
+        <hr>
+        <h1 align="cente"r>Мої улюблені книги</h1>
+        <hr>
+        
+        <h2 align="cente">Чому я люблю читати</h2>
+
+        <p><i>Читання книг</i> приносить мені велике задоволення. Це дає можливість зануритися в <b>нові світи</b>, <i>дізнатися</i> багато цікавого та <mark>розвивати</mark> свою <b>уяву</b>.</p>
+        
+        <hr>
+        <h2 align="cente">Мої улюблені книги</h2>
+
+        <ol>
+            <li>Збірка жахне Різдво - Валерія Малахова, Дарія Козаченко, Ліза Маслова та інші</li>
+            <li>Гаррі Поттер і філосовський камінь - Дж.К.Зоулінґ</li>
+            <li>Гаррі Поттер і таємна кімната - Дж.К. Роулінґ</li>
+        </ol>
+        <ul>
+            <li>Фентезійний детектив</li>
+            <li>Фентезі</li>
+            <li>Фентезі</li>
+        </ul>
+        <hr>
+        <h2 align="cente">Обкладинки книг</h2>
+        <ing scr="https://kebuk.com.ua/book/109492?srsltid=AYCX9vLPd1eNOrQ9augLp_RaKi5hGk7MAt3WS-3IlvS4BGxARxkvklP2" alt="Збірка жахне Різдво" width="200" height="300">
+        <ing scr="https://www.yakaboo.ua/harry-potter-and-the-philosophers-stone.html?srsltid=AYCX9vKj2Tf58q_HMKjcSmkxe8MWAAO51ho2_NW2Mv6dTxLhdLvLxD8I" alt="Гаррі Поттер і філософський камінь" width="200" height="300">
+        <ing scr="https://express.auchan.ua/garri-potter-i-taemna-kimnata-dzh-k-rouling-9789667047344-217998/" "Гаррі Поттер і таємна кімната" width="200" htight="300">
+        
+        <hr>
+        <h2 align="cente">Де купити ці книги</h2>
+        <p> Ви можете придбати ці книги на 
+        <a href="https://play.google.com/store/books/details?id=J6ZeEAAAQBAJ" target="_blank">Google play</a>
+        </p>
+        <p>Ви можете придбати ці книги на
+        <a href="https://www.olx.ua/d/uk/obyavlenie/kniga-gar-potter-ID11CEj4.html?search_reason=search%7Corganic" target="_blank">Olx</a>
+        </p>
+        <p>Ви можете придбати ці книги на
+        <a href="https://rozetka.com.ua/ua/a_ba_ba_ga_la_ma_ga_9789667047344/p8891149/" target="_blank">Розетка</a>
+        </p>
+        
+        <hr>
+        <h2 align="cente">Інформація про книги</h2>
+        <table border="1" cellpadding="10" cellspacing="0">
+            <tr>
+                <td>Назва книги</td>
+                <td>Автор</td>
+                <td>Жанр</td>
+            </tr>
+            <tr>
+                <td>Збірка жахне Різдво</td>
+                <td>Валерія Малахова, Дарія Козаченко, Ліза Маслова та інші</td>
+                <td>Фентезійний детектив</td>
+            </tr>
+            <tr>
+                <td>Гаррі Поттер і філосовський камінь</td>
+                <td>Дж.К.Зоулінґ</td>
+                <td>Фентезі</td>
+            </tr>
+            <tr>
+                <td>Гаррі Поттер і таємна кімната</td>
+                <td> Дж.К. Роулінґ</td>
+                <td>Фентезі</td>
+            </tr>
+        </table>
+
+        <h2>Відео про книги</h2>
+        <video controls width="500" height="300">
+            <sourse scr="Буктрейлер Дж. К. Роулінг _Гаррі Поттер і філософський камінь.mp4" type="video/mp4">
+                ВАш браузер не підтримує відтворення відео
+        </video>
+
+        <hr>
+        <h2>Зворотній зв'язок</h2>
+        <form action="submit_form.php" method="post">
+            <label for="name">Ім'я:</label>
+            <input type="text" id="name" name="name" required>
+            <label for="email">Електронна пошта</label>
+            <input type="email" id="email" name="email" required>
+            <label for="age">Вік:</label>
+            <input type="number" id="age" name="age" min="0" required>
+            <label for="message">Повідомлення:</label>
+            <textarea id="message" name="message" rows="4" required>></textarea>
+            <button type="submit">Відправити</button>
+        </form>
+        
+    </body>
+</html>
